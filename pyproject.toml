@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pose-estimation-lab"
+version = "1.0.0"
+description = "Dependency-free pose estimation laboratory: geometry, metrics, classification, reporting"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Ammar Abdel Fattah (عمار عبد الفتاح)" }]
+dependencies = []
+
+[project.scripts]
+pose-lab = "pose_lab.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
