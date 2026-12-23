@@ -12,7 +12,7 @@ no native extensions, no network access required.
 ## Quick start
 
 ```bash
-cd project47-pose-estimation-lab
+cd pose-estimation-lab
 PYTHONPATH=src python3 -m pose_lab demo
 PYTHONPATH=src python3 -m pose_lab analyze examples/sample_pose.json
 PYTHONPATH=src python3 -m pose_lab classify examples/sample_pose.json
